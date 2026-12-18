@@ -20,16 +20,19 @@ loaded into one DB).
 
 ## Adding a kara
 
-1. Drop `<kid>.kara.json` + `<kid>.ass` here, push.
-2. Put `<kid>.<ext>` in the server's `app/repos/caiomi/medias/`.
-3. On the server, run the manual update script (git pull + regen DB + previews/hardsubs):
-   ```
-   ssh tower /mnt/user/appdata/kmserver/scripts/km-update-caiomi.sh
-   ```
-   The kara.moe base auto-updates on its own daily (`km-update-base.sh` cron); this
-   repo only updates when you run the command above.
+**Through the website.** Sign in on kara.caiomi.moe and use the *Import* form (video,
+subtitles, metadata, and new tags if the ones you need do not exist yet). Submissions
+are published automatically: the server moves them into this repository, regenerates
+its database and pushes the commit here. A tag the kara references that exists neither
+in the database nor in the submission is dropped rather than blocking the kara.
 
-## Contents
+**By hand.**
 
-- `f19ee59a-…` — **Mermaid festa vol.1**, fan cover by Eimi Isami & Runie Ruse
-  (original by µ's / Love Live!). Collection: Caiomi.
+1. Add `karaokes/<kid>.kara.json` and `lyrics/<kid>.ass` (plus any new tag file under
+   `tags/`) and push.
+2. Put the media as `<kid>.<ext>` in the server's `repos/caiomi/medias/` folder.
+3. On the server, run the update script (git pull, database regeneration, previews and
+   hardsubs).
+
+The kara.moe base is updated nightly on its own; this repository is updated by the two
+mechanisms above.
