@@ -1,0 +1,17 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "DOLFA"
+    },
+    "name": "DOLFA",
+    "repository": "kara.caiomi.moe",
+    "tid": "fc5bc15b-3625-4ead-92b8-70ea968ed214",
+    "types": [
+      8
+    ]
+  }
+}
