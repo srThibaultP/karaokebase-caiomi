@@ -1,0 +1,79 @@
+{
+  "header": {
+    "version": 4,
+    "description": "Karaoke Mugen Karaoke Data File"
+  },
+  "medias": [
+    {
+      "default": true,
+      "duration": 133,
+      "filename": "5810f364-a1d3-41f1-a91d-95f868e7c5fd.mp4",
+      "filesize": 23546130,
+      "loudnorm": "-7.83,2.39,9.50,-18.15,-1.72",
+      "lyrics": [
+        {
+          "default": true,
+          "filename": "5810f364-a1d3-41f1-a91d-95f868e7c5fd.ass",
+          "version": "Default"
+        }
+      ],
+      "version": "Default"
+    }
+  ],
+  "data": {
+    "created_at": "2026-12-27T15:18:22.522Z",
+    "ignoreHooks": false,
+    "kid": "5810f364-a1d3-41f1-a91d-95f868e7c5fd",
+    "modified_at": "2026-12-27T15:20:07.141Z",
+    "parents": [
+      "b0e25d9e-15b6-48ee-a81f-5a22f892ba36"
+    ],
+    "repository": "kara.caiomi.moe",
+    "songname": "JPN - Kanade Otonose - MV - Surges ~ Cover Vers",
+    "tags": {
+      "authors": [
+        "1631228b-9125-497a-aafc-66f920a44a02",
+        "2c1f4c76-4de9-4548-9aa5-bc64ab296076"
+      ],
+      "collections": [
+        "c7db86a0-ff64-4044-9be4-66dd1ef1d1c1"
+      ],
+      "creators": [
+        "9002ec8a-8d28-4a39-b454-999da2f06372"
+      ],
+      "families": [
+        "0377db02-3af6-43b8-9b08-c759df3d25c3"
+      ],
+      "langs": [
+        "4dcf9614-7914-42aa-99f4-dbce2e059133"
+      ],
+      "origins": [
+        "5106d71b-a78e-4d19-a16d-f8fb6719538a"
+      ],
+      "singers": [
+        "68a1e1c7-9cbd-46de-a611-23d9d3bbe544"
+      ],
+      "songtypes": [
+        "7be1b15c-cff8-4b37-a649-5c90f3d569a9"
+      ],
+      "songwriters": [
+        "ea05cda1-bb09-4818-9ec1-78b21ac84c44"
+      ],
+      "versions": [
+        "03e1e1d2-8641-47b7-bbcb-39a3df9ff21c"
+      ],
+      "franchises": [
+        "0263d413-17bb-4cee-a311-6dd896eda1c9"
+      ],
+      "groups": [
+        "8e209ae4-4381-438f-89dc-1b21752027d2",
+        "8c22c899-b3ed-42da-a548-ce00f950798b"
+      ]
+    },
+    "titles": {
+      "eng": "Surges"
+    },
+    "titles_default_language": "eng",
+    "year": 2026
+  }
+}
