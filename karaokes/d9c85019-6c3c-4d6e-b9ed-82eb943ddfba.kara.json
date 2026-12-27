@@ -1,0 +1,81 @@
+{
+  "header": {
+    "version": 4,
+    "description": "Karaoke Mugen Karaoke Data File"
+  },
+  "medias": [
+    {
+      "default": true,
+      "duration": 115,
+      "filename": "d9c85019-6c3c-4d6e-b9ed-82eb943ddfba.mkv",
+      "filesize": 18661552,
+      "loudnorm": "-7.87,1.15,4.90,-18.30,-0.42",
+      "lyrics": [
+        {
+          "default": true,
+          "filename": "d9c85019-6c3c-4d6e-b9ed-82eb943ddfba.ass",
+          "version": "Default"
+        }
+      ],
+      "version": "Default"
+    }
+  ],
+  "data": {
+    "comment": "https://www.youtube.com/watch?v=VNU2BDdgPZ8",
+    "created_at": "2026-12-27T15:36:08.772Z",
+    "from_display_type": "singers",
+    "ignoreHooks": false,
+    "kid": "d9c85019-6c3c-4d6e-b9ed-82eb943ddfba",
+    "modified_at": "2026-12-27T15:47:17.322Z",
+    "repository": "kara.caiomi.moe",
+    "songname": "ENG, JPN - Calliope Mori - GAME MV - Ibasho",
+    "tags": {
+      "authors": [
+        "1b551920-b7a6-4ea5-b6db-f358849cacc6"
+      ],
+      "collections": [
+        "72a39c37-ab20-44e8-976b-006557ead0bd"
+      ],
+      "families": [
+        "0377db02-3af6-43b8-9b08-c759df3d25c3"
+      ],
+      "groups": [
+        "8e209ae4-4381-438f-89dc-1b21752027d2"
+      ],
+      "langs": [
+        "de5eda1c-5fb3-46a6-9606-d4554fc5a1d6",
+        "4dcf9614-7914-42aa-99f4-dbce2e059133"
+      ],
+      "origins": [
+        "dbedd6b3-d125-4cd8-aa32-c4175e4ca3a3",
+        "5106d71b-a78e-4d19-a16d-f8fb6719538a"
+      ],
+      "platforms": [
+        "213a1a15-e73a-4a08-b3f6-b6e2745a82e5"
+      ],
+      "series": [
+        "5524115d-f403-4863-aace-4f702f932e5a"
+      ],
+      "singers": [
+        "c4cd517c-9219-4757-9d66-0ffb56c754f9"
+      ],
+      "songtypes": [
+        "7be1b15c-cff8-4b37-a649-5c90f3d569a9"
+      ],
+      "songwriters": [
+        "4d3814b4-59c9-4866-965e-506a6859f35c",
+        "c4cd517c-9219-4757-9d66-0ffb56c754f9"
+      ],
+      "franchises": [
+        "c14b9cbe-20c5-4efc-a4ac-cc2d78fb13b7",
+        "0263d413-17bb-4cee-a311-6dd896eda1c9"
+      ]
+    },
+    "titles": {
+      "jpn": "Ibasho",
+      "eng": "Where I Belong"
+    },
+    "titles_default_language": "jpn",
+    "year": 2021
+  }
+}
