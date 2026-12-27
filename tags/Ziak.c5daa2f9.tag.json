@@ -1,0 +1,17 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "Ziak"
+    },
+    "name": "Ziak",
+    "repository": "kara.caiomi.moe",
+    "tid": "c5daa2f9-9594-4014-8a42-9d8045b2e8b7",
+    "types": [
+      2
+    ]
+  }
+}

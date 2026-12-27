@@ -1,0 +1,17 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "Jango"
+    },
+    "name": "Jango",
+    "repository": "kara.caiomi.moe",
+    "tid": "16152664-eec2-4004-8b95-110dcfaecf65",
+    "types": [
+      8
+    ]
+  }
+}
