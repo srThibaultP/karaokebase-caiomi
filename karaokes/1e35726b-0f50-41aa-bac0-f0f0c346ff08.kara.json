@@ -1,0 +1,83 @@
+{
+  "header": {
+    "version": 4,
+    "description": "Karaoke Mugen Karaoke Data File"
+  },
+  "medias": [
+    {
+      "default": true,
+      "duration": 199,
+      "filename": "1e35726b-0f50-41aa-bac0-f0f0c346ff08.mp4",
+      "filesize": 377267426,
+      "loudnorm": "-13.20,-0.07,5.50,-23.30,-0.39",
+      "lyrics": [
+        {
+          "default": true,
+          "filename": "1e35726b-0f50-41aa-bac0-f0f0c346ff08.ass",
+          "version": "Default"
+        }
+      ],
+      "version": "Default"
+    }
+  ],
+  "data": {
+    "created_at": "2026-12-27T15:21:02.166Z",
+    "ignoreHooks": false,
+    "kid": "1e35726b-0f50-41aa-bac0-f0f0c346ff08",
+    "modified_at": "2026-12-27T15:22:26.739Z",
+    "parents": [
+      "e77c85e7-259c-4240-98e4-dcd3cea1905a"
+    ],
+    "repository": "kara.caiomi.moe",
+    "songname": "ENG, JPN - Baelz Hakos - LIVE - Shô ~ Cover Vers",
+    "tags": {
+      "authors": [
+        "79e0aa7d-da9a-4e9a-aa2b-64056a83b49b",
+        "2c1f4c76-4de9-4548-9aa5-bc64ab296076"
+      ],
+      "collections": [
+        "c7db86a0-ff64-4044-9be4-66dd1ef1d1c1"
+      ],
+      "families": [
+        "5391f9fe-638c-415f-8dc9-958e3a2c5787"
+      ],
+      "groups": [
+        "8e209ae4-4381-438f-89dc-1b21752027d2"
+      ],
+      "langs": [
+        "4dcf9614-7914-42aa-99f4-dbce2e059133",
+        "de5eda1c-5fb3-46a6-9606-d4554fc5a1d6"
+      ],
+      "origins": [
+        "5106d71b-a78e-4d19-a16d-f8fb6719538a"
+      ],
+      "singers": [
+        "37a0d0df-aab7-482b-b2f2-65b9ca1cc639"
+      ],
+      "songtypes": [
+        "a0167949-580c-4de3-bf13-497e462e02f3"
+      ],
+      "songwriters": [
+        "5f20186f-004f-4053-927a-0d2929836f3f",
+        "efd0804f-25ff-4db8-99ed-9bdd3b28e103",
+        "ff1aec1d-751a-40ff-bbff-a3f0fd5e9749"
+      ],
+      "versions": [
+        "03e1e1d2-8641-47b7-bbcb-39a3df9ff21c"
+      ],
+      "franchises": [
+        "0263d413-17bb-4cee-a311-6dd896eda1c9"
+      ]
+    },
+    "titles": {
+      "eng": "Show",
+      "jpn": "唱",
+      "qro": "Shô"
+    },
+    "titles_aliases": [
+      "Shou"
+    ],
+    "titles_default_language": "qro",
+    "year": 2025
+  }
+}
