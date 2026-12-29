@@ -1,0 +1,17 @@
+{
+  "header": {
+    "description": "Karaoke Mugen Tag File",
+    "version": 1
+  },
+  "tag": {
+    "i18n": {
+      "eng": "Ryohei Sawaguchi"
+    },
+    "name": "Ryohei Sawaguchi",
+    "repository": "kara.caiomi.moe",
+    "tid": "a0d56f51-5c99-4404-ac6b-da66549940d6",
+    "types": [
+      8
+    ]
+  }
+}
